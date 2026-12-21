@@ -1,9 +1,9 @@
 <h1 align="center">🌙 Amritanshu Coder — Developer Portfolio</h1>
 
 <p align="center">
-  <a href="https://amritanshucoder.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Portfolio-blueviolet?style=for-the-badge&logo=vercel"></a>
-  <a href="https://github.com/Amritanshucoder/Portfolio/stargazers"><img src="https://img.shields.io/github/stars/Amritanshucoder/Portfolio?style=for-the-badge&color=yellow"></a>
-  <a href="https://github.com/Amritanshucoder/Portfolio"><img src="https://img.shields.io/github/repo-size/Amritanshucoder/Portfolio?style=for-the-badge&color=success"></a>
+  <a href="https://amritanshu-s.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Portfolio-blueviolet?style=for-the-badge&logo=vercel"></a>
+  <a href="https://github.com/amritanshu-s/Portfolio/stargazers"><img src="https://img.shields.io/github/stars/amritanshu-s/Portfolio?style=for-the-badge&color=yellow"></a>
+  <a href="https://github.com/amritanshu-s/Portfolio"><img src="https://img.shields.io/github/repo-size/amritanshu-s/Portfolio?style=for-the-badge&color=success"></a>
 </p>
 
 ---
@@ -22,7 +22,7 @@ It showcases skills, projects, and contact details in a modern and responsive la
 
 | 💻 Desktop View | 📱 Mobile View |
 |-----------------|----------------|
-| ![Desktop Preview](https://amritanshucoder.github.io/Portfolio/desktop-preview.png) | ![Mobile Preview](https://amritanshucoder.github.io/Portfolio/mobile-preview.png) |
+| ![Desktop Preview](https://amritanshu-s.github.io/Portfolio/desktop-preview.png) | ![Mobile Preview](https://amritanshu-s.github.io/Portfolio/mobile-preview.png) |
 
 ---
 
